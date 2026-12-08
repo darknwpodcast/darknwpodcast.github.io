@@ -1,5 +1,4 @@
 import AllTheCircleButtons from './components/AllTheCircleButtons.react.js';
-import Countdown from "./components/Countdown.react";
 import Nav from "./components/Nav.react";
 import Masthead from "./components/Masthead.react";
 import Signup from "./components/Signup.react";
@@ -28,7 +27,6 @@ function Episodes() {
             </div>
             <div className="col-md-6">
               <div className="featured-text text-center text-lg-left">
-                <Countdown />
                 <p>
                   <a href="https://creators.spotify.com/pod/profile/darknwpodcast">Platform hosting site{' '}
                     <i className="fa-solid fa-arrow-up-right-from-square"></i>

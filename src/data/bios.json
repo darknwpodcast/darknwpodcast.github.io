@@ -4,7 +4,10 @@
     "photo": "./Ron.jpg",
     "blurb": "Ron Leota is an audio engineer and multi-faceted nerd born and raised in the Pacific Northwest. When he's not in the studio recording or editing audio projects, he's designing roleplaying games. He was the original creator and audio engineer for the NW Nerdcast podcast and now develops games under the Leota Roleplaying moniker. Ron has also lent his voice to various audiobooks and indie games as a voice actor.",
     "roles": "Co-Creator, Director, Audio Engineer, Editor, Voice Actor, Sound Recordist, Social Media Manager",
-    "voiceOf": "Jake",
+    "voiceOf": {
+      "Season 1": "Jake",
+      "Season 2": "Frank"
+    },
     "imdb": "https://www.imdb.com/name/nm17616458/",
     "socials": {
       "fb": "https://facebook.com/leotaroleplaying"
@@ -15,7 +18,10 @@
     "photo": "./Kairsten.jpg",
     "blurb": "Kairsten Fay is a storyteller who has lived in the Pacific Northwest since 2016. This podcast is her first work of fiction; she has previously performed comedic storytelling and comedy stand-up. She also runs a tech culture blog on Medium for software engineers.",
     "roles": "Co-Creator, Writer, Editor, Voice Actor, Webmaster, Graphic Designer, Social Media Manager",
-    "voiceOf": "Hazel",
+    "voiceOf": {
+      "Season 1": "Hazel",
+      "Season 2": "Tiffany, Linda Hazzard"
+    },
     "imdb": "https://www.imdb.com/name/nm17616459/",
     "socials": {
       "medium": "https://kairsten-fay.medium.com",
@@ -28,7 +34,10 @@
     "photo": "./Alex.jpg",
     "blurb": "E. Alex Gardipe is a Seattle based actor and comedian with credits in both independent films and videogames. A lifelong gamer and LARPer, this giant of a man is literally one of the biggest nerds you'll ever meet!",
     "roles": "Voice Actor",
-    "voiceOf": "Dark Northwest (Narrator)",
+    "voiceOf": {
+      "Season 1": "Dark Northwest (Narrator)",
+      "Season 2": "Dark Northwest (Narrator)"
+    },
     "imdb": "https://www.imdb.com/name/nm5188773/",
     "socials": {
       "website": "https://alexponential.wixsite.com/voiceactor"
@@ -39,7 +48,10 @@
     "photo": "./Robbie.jpg",
     "blurb": "Robbie Clifford recently landed on Tacoma, but grew up in Japan and is, in fact, part mecha. He is a freelance illustrator who has done design work for Marvel & Lucasfilm, and recently turned his sights on voice acting.",
     "roles": "Voice Actor",
-    "voiceOf": "Andy",
+    "voiceOf": {
+      "Season 1": "Andy",
+      "Season 2": "Andy"
+    },
     "imdb": "https://www.imdb.com/name/nm17616462/",
     "socials": {
       "ig": "https://www.instagram.com/cyrinnic/",
@@ -53,7 +65,10 @@
     "photo": "./Arden.jpg",
     "blurb": "Cosplay content creator and Actor, this is Arden's first Acting role off the stage. His acting experience spans over 5 years and 12 shows, most of which musicals, though he’s been in several he straight plays, has several improv shows under his belt and even works as a scare actor every October",
     "roles": "Voice Actor, Social Media Consultant",
-    "voiceOf": "Lilly",
+    "voiceOf": {
+      "Season 1": "Lilly",
+      "Season 2": "Shelby"
+    },
     "imdb": "https://www.imdb.com/name/nm17616457/",
     "socials": {
       "ig": "https://www.instagram.com/ardendoescosplay",
@@ -65,7 +80,10 @@
     "photo": "./Cassandra.jpg",
     "blurb": "Cassandra is thrilled to make her voice acting debut with Dark Northwest, a project that intertwines her passions for acting, history, and storytelling. Born and raised in California, Cassandra discovered the power of combining these interests while performing first-person historical interpretations at Ardenwood Historic Park. Over the years, she has pursued these passions separately, earning a bachelor's degree in history and also LARPing for the past decade. Now, she is excited to bring them together again. Cassandra traded the California sunshine for the moody Pacific Northwest 15 years ago, eventually settling in Washington state. Day to day, she can be found raising a tiny human with her husband, volunteering with her local Pride group, experimenting in the kitchen, and enjoying a good book (usually at the same time, thanks to audiobooks). Cassandra looks forward to exploring more voice acting and narration opportunities in the future.",
     "roles": "Voice Actor",
-    "voiceOf": "Tara",
+    "voiceOf": {
+      "Season 1": "Tara",
+      "Season 2": "Victoria"
+    },
     "imdb": "https://www.imdb.com/name/nm17616463/",
     "socials": {
       "email": "mailto:Cass.schwartz@gmail.com",
@@ -77,7 +95,10 @@
     "photo": "./Zephyr.jpeg",
     "blurb": "A lifelong horror fan and podcast junkie, and this project marks his voice acting debut—screaming, muttering, and meeting horrific ends as additional voices and background characters in Dark Northwest. Zephyr grew up along Stevens Pass, where the story is set, so getting to be part of something spooky in his own backyard feels extra special. Zephyr comes from a background in theatre, writing, and LARP, and he has always loved stepping into character. Voice acting has been a dream of his for years, and he is beyond excited (and maybe a little scared) to finally bring that to life in Dark Northwest.",
     "roles": "Voice Actor",
-    "voiceOf": "Gene the Skier",
+    "voiceOf": {
+      "Season 1": "Gene the Skier",
+      "Season 2": "Benny Slay, Sam Hazzard"
+    },
     "imdb": "https://www.imdb.com/name/nm17616460/",
     "socials": {
       "tiktok": "https://www.tiktok.com/@hwymancharon",
@@ -89,7 +110,10 @@
     "photo": "./Jon.jpeg",
     "blurb": "Jon was born and raised in central California and wandered  North to the magical lands of the Greater Seattle Area in the late 2000's. He has always enjoyed acting and roleplaying. Dark Northwest is his first voice acting role. Fun fact: It's no wonder Jon eventually migrated to the Pacific Northwest as he is in fact a strategically shaved bigfoot.",
     "roles": "Voice Actor",
-    "voiceOf": "Ranger Hill",
+    "voiceOf": {
+      "Season 1": "Ranger Hill",
+      "Season 2": "Gunnar"
+    },
     "imdb": "https://www.imdb.com/name/nm17616461/",
     "socials": {
       "ig": "https://www.instagram.com/cuckoo_for_chaos",
@@ -109,7 +133,7 @@
     "name": "Steve Kelsey",
     "photo": "./demo-image-02.jpg",
     "blurb": "Steve is the owner and creator of Dying of Exposure, a creative platform hub.",
-    "roles": "Executive Producer",
+    "roles": "Executive Producer (Season 2)",
     "imdb": "https://www.imdb.com/name/nm17680539/",
     "socials": {
       "website": "https://dyingofexposure.com"

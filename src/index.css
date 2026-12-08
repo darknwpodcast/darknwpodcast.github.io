@@ -11399,6 +11399,10 @@ body {
 .countdown-section {
   padding: 3rem 0;
 }
+.masthead-countdown .countdown-section {
+  padding: 0.5rem 0 1rem;
+  color: #fff;
+}
 
 .contact-section-container {
   padding-top: 4rem;

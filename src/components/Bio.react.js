@@ -14,9 +14,18 @@ function Bio(props) {
       <p className="mb-0 text-white-50">
         <b>Roles:</b> {member.roles}
       </p>
-      <p className="mb-0 text-white-50">
-        {member.voiceOf != null ? <><b>Voice of:</b> {member.voiceOf}, various others. </>: null}
-      </p>
+      {member.voiceOf != null ? (
+        <>
+          <br />
+          <p className="mb-0 text-white-50"><b>Voice of:</b></p>
+          {Object.entries(member.voiceOf).map(([season, characters]) => (
+            <p className="mb-0 text-white-50" key={season}>
+              {season}: {characters}
+            </p>
+          ))}
+          <p className="mb-0 text-white-50">...and various others.</p>
+        </>
+      ) : null}
       <br />
       <p className="mb-0 text-white-50">
         For full credits, visit{' '}

@@ -1,6 +1,7 @@
 import {HashLink} from 'react-router-hash-link';
+import Countdown from './Countdown.react';
 
-const EPISODE_PREVIEW_URL = "https://creators.spotify.com/pod/profile/darknwpodcast/embed/episodes/Season-2-Trailer-e3qcthg/a-acur5ku"; // S02 trailer
+const EPISODE_PREVIEW_URL = "https://open.spotify.com/embed/episode/59jkY5joN7OoDQtGZLpLp0?utm_source=generator&t=0&theme=0"; // S02 trailer
 const CREATORS_PLATFORM_URL = "https://creators.spotify.com/pod/profile/darknwpodcast";
 
 const pageThemes = {
@@ -17,8 +18,9 @@ const pageThemes = {
     tagline: "The Story Behind the Story",
   },
   episodes: {
-    label: "Episode Data, RSS Feed & More",
+    label: "Season 2 Part 2 returns Friday, Jan 8, 2027",
     icon: "fa-solid fa-headphones",
+    showCountdown: true,
     accentClass: "masthead-episodes",
     tagline: "Dive Into the Darkness",
   },
@@ -46,6 +48,11 @@ function Masthead(props) {
             <h2 className="text-white-50 mx-auto mt-2 mb-4">
               {theme.label}
             </h2>
+            {theme.showCountdown ? (
+              <div className="masthead-countdown">
+                <Countdown />
+              </div>
+            ) : null}
             <div className="masthead-divider"></div>
             <iframe id="trailer" title="spotify-trailer" data-testid="embed-iframe"
               src={EPISODE_PREVIEW_URL}

@@ -1,6 +1,25 @@
 import React, { useEffect, useRef, useState, useCallback } from "react";
 import mapLocations from "../data/mapLocations.json";
 
+// CARTO basemaps now require a (free) API key: https://carto.com/basemaps/apikey
+// Set REACT_APP_CARTO_API_KEY in .env before building. Without a key, CARTO
+// serves "API KEY REQUIRED" watermark tiles, so fall back to OpenStreetMap.
+const CARTO_API_KEY = process.env.REACT_APP_CARTO_API_KEY;
+const OSM_ATTRIBUTION =
+  '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
+const TILE_LAYER = CARTO_API_KEY
+  ? {
+      url: `https://basemaps.cartocdn.com/rastertiles/light_all/{z}/{x}/{y}{r}.png?key=${CARTO_API_KEY}`,
+      options: {
+        attribution: `${OSM_ATTRIBUTION} &copy; <a href="https://carto.com/attributions">CARTO</a>`,
+        maxZoom: 20,
+      },
+    }
+  : {
+      url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+      options: { attribution: OSM_ATTRIBUTION, maxZoom: 19 },
+    };
+
 function PNWMap() {
   const mapRef = useRef(null);
   const mapInstanceRef = useRef(null);
@@ -90,15 +109,7 @@ function PNWMap() {
       const pnwCenter = [48.751616314349484, -122.47810779373064]; // Bellingham
       const map = L.map(mapRef.current).setView(pnwCenter, 5);
 
-      L.tileLayer(
-        "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
-        {
-          attribution:
-            '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-          subdomains: "abcd",
-          maxZoom: 20,
-        }
-      ).addTo(map);
+      L.tileLayer(TILE_LAYER.url, TILE_LAYER.options).addTo(map);
 
       const darkIcon = L.divIcon({
         className: "pnw-map-marker",
