@@ -50,7 +50,7 @@ function About() {
               <div className="featured-text text-center text-lg-left">
                 <h3>Season 2</h3>
                 <p className="text-black-50 mb-0">
-                  Journey into the legend of Starvation Heights. When two sisters visit Olalla, WA, a sightseeing trip turns sinister at the site of Wilderness Heights Sanitarium, where "The Starvation Doctor" Linda Burford Hazzard's fasting cure claimed dozens of lives.
+                  Journey into the legend of Starvation Heights. When two sisters visit Olalla, WA, a sightseeing trip turns sinister at the site of Wilderness Heights Sanitarium, where "The Starvation Doctor" Linda Burfield Hazzard's fasting cure claimed dozens of lives.
                   The first half is streaming now on all your favorite podcast platforms, and the season resumes Friday, January 8, 2027.
                 </p>
                 <br />
