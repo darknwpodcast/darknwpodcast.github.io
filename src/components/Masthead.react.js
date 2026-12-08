@@ -1,11 +1,11 @@
 import {HashLink} from 'react-router-hash-link';
 
-const EPISODE_PREVIEW_URL = "https://open.spotify.com/embed/episode/3NZDG4vn4rQkvPGZe1FjwA?utm_source=generator&t=0&theme=0"; // S01 trailer
+const EPISODE_PREVIEW_URL = "https://creators.spotify.com/pod/profile/darknwpodcast/embed/episodes/Season-2-Trailer-e3qcthg/a-acur5ku"; // S02 trailer
 const CREATORS_PLATFORM_URL = "https://creators.spotify.com/pod/profile/darknwpodcast";
 
 const pageThemes = {
   home: {
-    label: "Season 1 now streaming on all podcast platform providers",
+    label: "Season 2 Part 1 now streaming on all podcast platforms. Part 2 returns Friday, Jan 8, 2027",
     icon: "fa-solid fa-house-chimney",
     accentClass: "masthead-home",
     tagline: "An Audio Drama Horror Podcast",

@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 
-const CURRENT_SEASON = 1;
-const EVENT_DATE = "Sep 5, 2025 00:00:00-07:00";
+const CURRENT_SEASON = 2;
+const EVENT_DATE = "Jan 8, 2027 00:00:00-08:00"; // S02 Part 2 return (midnight PST)
 
 function getCurrentTime() {
     return new Date().getTime();
@@ -41,7 +41,7 @@ function Countdown() {
         <section className="countdown-section text-center">
             <div className="row gx-4 gx-lg-5 justify-content-center">
                 <p className="countdown">{content}</p>
-                {timeRemaining > 0 ? <p>Until Season {CURRENT_SEASON} premiere</p> : null}
+                {timeRemaining > 0 ? <p>Until Season {CURRENT_SEASON} returns</p> : null}
             </div>
         </section>
     );

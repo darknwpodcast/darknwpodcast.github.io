@@ -48,10 +48,19 @@ function About() {
             </div>
             <div className="col-md-6">
               <div className="featured-text text-center text-lg-left">
+                <h3>Season 2</h3>
+                <p className="text-black-50 mb-0">
+                  Journey into the legend of Starvation Heights. When two sisters visit Olalla, WA, a sightseeing trip turns sinister at the site of Wilderness Heights Sanitarium, where "The Starvation Doctor" Linda Burford Hazzard's fasting cure claimed dozens of lives.
+                  The first half is streaming now on all your favorite podcast platforms, and the season resumes Friday, January 8, 2027.
+                </p>
+                <br />
                 <h3>Season 1</h3>
                 <p className="text-black-50 mb-0">
                   Follow a group of young friends investigating a tragedy at the haunted Old Cascade Tunnel in Wellington, WA—the site of one of the worst train disasters in U.S. history.
-Dark Northwest is an audio drama horror podcast inspired by real supernatural events in the Pacific Northwest. Now streaming on all your favorite podcast platforms.
+                </p>
+                <br />
+                <p className="text-black-50 mb-0">
+                  Dark Northwest is an audio drama horror podcast inspired by real supernatural events in the Pacific Northwest.
                 </p>
                 <br />
                 <p className="text-black-50 mb-0">
