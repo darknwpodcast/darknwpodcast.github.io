@@ -47,6 +47,16 @@ class RssFeedFetcher {
         });
       }
 
+  // The feed has no Spotify episode IDs, but each episode link
+  // (.../pod/show/<profile>/episodes/<slug>) maps to a Spotify for Creators embed.
+  toEmbedUrl(link: string): ?string {
+    const match = link.match(/\/pod\/(?:show|profile)\/([^/]+)\/episodes\/([^/?#]+)/);
+    if (!match) {
+      return null;
+    }
+    return `https://creators.spotify.com/pod/profile/${match[1]}/embed/episodes/${match[2]}`;
+  }
+
   fetchEpisodes() {
     fetch(this.rssFeed)
         .then(response => response.text())
@@ -58,16 +68,22 @@ class RssFeedFetcher {
             let html = ``;
             items.forEach(itemElement => {
                 const link = this.parseXMLString(itemElement, "link");
-                console.log(link);
+                const title = this.parseXMLString(itemElement, "title");
+                const embedUrl = this.toEmbedUrl(link);
+                const player = embedUrl
+                    ? `<iframe class="episode-embed" title="${title.replace(/"/g, "&quot;")}"
+                               data-src="${embedUrl}" frameborder="0" scrolling="no"></iframe>`
+                    : ``;
                 html += `
                     <div>
                         <h4>
                             <a href=${link}
                                target="_blank" rel="noopener">
-                                 ${this.parseXMLString(itemElement, "title")}
+                                 ${title}
                                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </a>
                         </h4>
+                        ${player}
                         <p>
                            ${this.parseXMLString(itemElement, "description")}
                         </p>
@@ -81,9 +97,35 @@ class RssFeedFetcher {
             var feed = document.getElementById("rss-feed-id");
             if (feed) {
                 feed.innerHTML = html;
+                this.lazyLoadPlayers(feed);
             }
         });
       }
+
+  // Spotify players are slow to load, so only start loading each one when it
+  // scrolls close to the viewport (native loading="lazy" starts much earlier).
+  lazyLoadPlayers(container: HTMLElement) {
+    const players = container.querySelectorAll("iframe[data-src]");
+    const load = (iframe) => {
+      iframe.src = iframe.dataset.src;
+      iframe.removeAttribute("data-src");
+    };
+
+    if (!("IntersectionObserver" in window)) {
+      players.forEach(load);
+      return;
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          load(entry.target);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: "800px 0px" });
+    players.forEach((iframe) => observer.observe(iframe));
+  }
     }
 
 export default RssFeedFetcher;
